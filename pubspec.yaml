@@ -1,0 +1,36 @@
+name: sawweb_admin
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  standard_searchbar: ^2.0.0
+  font_awesome_flutter: ^10.7.0
+  google_maps_flutter: ^2.2.0
+  image_picker: ^1.1.2
+  file_picker: ^10.1.9
+  url_launcher: ^6.3.1
+  location: ^5.0.3
+  intl: ^0.19.0
+  syncfusion_flutter_charts: ^29.2.9
+  flutter_localizations:
+    sdk: flutter
+  
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: AlexandriaArabic
+      fonts:
+        - asset: fonts/Alexandria.ttf
